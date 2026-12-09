@@ -1,0 +1,6 @@
+<resources>
+    <color name="accent">#00E5FF</color>
+    <color name="scrim">#66000000</color>
+    <color name="drawer_bg">#F2060912</color>
+    <color name="icon_bg">#05070D</color>
+</resources>
